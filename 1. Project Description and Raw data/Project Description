@@ -1,1 +1,54 @@
+# Bright Coffee Shop – Sales Analysis
 
+## Project Overview
+
+This project focuses on analysing historical sales transactions for Bright Coffee Shop to identify revenue drivers, evaluate product performance, and understand customer purchasing patterns across different times of the day.
+
+Using Databricks, SQL, Microsoft Excel and Power BI, the project involved data cleaning, transformation, analysis and visualization to convert raw transactional data into meaningful business insights.
+
+## Project Objectives
+
+- Identify the highest and lowest revenue-generating products.
+- Analyse sales performance across different time intervals.
+- Determine peak sales periods and product demand patterns.
+- Evaluate product categories based on revenue and quantities sold.
+- Develop data-driven recommendations to improve business performance.
+
+## Project Workflow
+
+1. Data Planning & Architecture
+
+- Designed a data flow and architecture diagram in Miro.
+- Defined key business questions, analytical requirements and calculations.
+
+2. Data Processing – Databricks
+
+- Converted and imported the raw Excel dataset.
+- Cleaned and transformed data using SQL.
+- Created 30-minute transaction time buckets.
+- Standardised unit prices and calculated total transaction revenue.
+
+3. Data Analysis & Visualization
+
+- Analysed revenue by product type and category.
+- Identified peak sales periods and best-selling products.
+- Developed pivot tables, charts and interactive dashboards to communicate findings.
+
+4. Business Insights & Recommendations
+
+- Identified opportunities to increase revenue during low-performing time slots.
+- Recommended inventory optimisation based on best-selling products.
+- Proposed promotional strategies for underperforming products.
+- Explored opportunities for automated reporting and future multi-location performance tracking.
+
+##  Tools & Technologies
+
+- Databricks: Data ingestion, cleaning and transformation.
+- SQL: Data manipulation, aggregation and analytical queries.
+- Microsoft Excel: Pivot tables and exploratory analysis.
+- Power BI: Data visualization and interactive reporting.
+- Miro: Project planning and data architecture.
+
+Project Outcome
+
+The project demonstrates an end-to-end data analytics workflow, transforming raw coffee shop sales transactions into actionable business intelligence. The final objective is to equip management with insights that support informed decision-making, improve product performance and drive sustainable revenue growth.
