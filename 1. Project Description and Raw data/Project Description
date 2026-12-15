@@ -1,12 +1,12 @@
-# Bright Coffee Shop – Sales Analysis
+Bright Coffee Shop – Sales Analysis
 
-## Project Overview
+Project Overview
 
 This project focuses on analysing historical sales transactions for Bright Coffee Shop to identify revenue drivers, evaluate product performance, and understand customer purchasing patterns across different times of the day.
 
 Using Databricks, SQL, Microsoft Excel and Power BI, the project involved data cleaning, transformation, analysis and visualization to convert raw transactional data into meaningful business insights.
 
-## Project Objectives
+Project Objectives
 
 - Identify the highest and lowest revenue-generating products.
 - Analyse sales performance across different time intervals.
@@ -14,7 +14,7 @@ Using Databricks, SQL, Microsoft Excel and Power BI, the project involved data c
 - Evaluate product categories based on revenue and quantities sold.
 - Develop data-driven recommendations to improve business performance.
 
-## Project Workflow
+Project Workflow
 
 1. Data Planning & Architecture
 
@@ -41,7 +41,7 @@ Using Databricks, SQL, Microsoft Excel and Power BI, the project involved data c
 - Proposed promotional strategies for underperforming products.
 - Explored opportunities for automated reporting and future multi-location performance tracking.
 
-##  Tools & Technologies
+Tools & Technologies
 
 - Databricks: Data ingestion, cleaning and transformation.
 - SQL: Data manipulation, aggregation and analytical queries.
